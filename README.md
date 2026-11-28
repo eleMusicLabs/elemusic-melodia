@@ -1,5 +1,6 @@
 # elemusic-melodia-v1: Clean-Room Predominant-Melody Pitch & Salience Extractor (Apache-2.0)
 
+[![CI](https://github.com/eleMusicLabs/elemusic-melodia/actions/workflows/ci.yml/badge.svg)](https://github.com/eleMusicLabs/elemusic-melodia/actions/workflows/ci.yml)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-eleMusicLabs%2Felemusic--melodia-181717?style=flat-square)](https://github.com/eleMusicLabs/elemusic-melodia)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-elemusic--melodia--v1-f59e0b?style=flat-square)](https://huggingface.co/elemusic/elemusic-melodia-v1)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-16a34a?style=flat-square)](LICENSE)
