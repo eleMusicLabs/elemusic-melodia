@@ -1,0 +1,25 @@
+{
+  "version": "elemusic-melodia-v1",
+  "module_sha256": "c2d6b84b014bdc32c95d82d6b0272375d02044a9182b152f69dcd918644eb2a0",
+  "license": "Apache-2.0",
+  "github_repository": "https://github.com/eleMusicLabs/elemusic-melodia",
+  "huggingface_repository": "https://huggingface.co/elemusic/elemusic-melodia-v1",
+  "runtime_dependencies": [
+    "numpy (BSD-3-Clause)",
+    "scipy (BSD-3-Clause)"
+  ],
+  "learned_weights": 0,
+  "copyleft_dependencies": 0,
+  "stratified_benchmark": {
+    "tracks": 80,
+    "audio_minutes": 207.24,
+    "sample_rate_hz": 44100,
+    "pearson_r_vs_reference": 0.9767,
+    "spearman_rho_vs_reference": 0.9727,
+    "mean_abs_ms_delta": 0.0276,
+    "median_abs_ms_delta": 0.0218,
+    "negative_control_margin_agreement": 0.9875,
+    "median_wall_seconds_per_120s_track": 2.835,
+    "realtime_speedup_factor": 42.3
+  }
+}

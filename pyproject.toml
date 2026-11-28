@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elemusic-melodia"
+version = "1.0.0"
+description = "Clean-room, AGPL-free Python/NumPy/SciPy implementation of Salamon & Gomez (2012) predominant-melody pitch contour extraction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "eleMusic Labs", email = "hello@elemusiclabs.com"}]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.urls]
+Homepage = "https://huggingface.co/elemusic/elemusic-melodia-v1"
+Repository = "https://github.com/eleMusicLabs/elemusic-melodia"
+Studio = "https://elemusic.studio"
+
+[tool.setuptools]
+py-modules = ["elemusic_melodia"]
