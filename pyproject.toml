@@ -15,7 +15,6 @@ dependencies = ["numpy>=1.24", "scipy>=1.10"]
 [project.urls]
 Homepage = "https://huggingface.co/elemusic/elemusic-melodia-v1"
 Repository = "https://github.com/eleMusicLabs/elemusic-melodia"
-Studio = "https://elemusic.studio"
 
 [tool.setuptools]
 py-modules = ["elemusic_melodia"]
