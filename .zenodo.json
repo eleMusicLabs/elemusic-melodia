@@ -1,0 +1,38 @@
+{
+  "title": "elemusic-melodia: Clean-Room Predominant-Melody Pitch and Salience Extractor",
+  "description": "<p>Clean-room, AGPL-free Python, NumPy, and SciPy implementation of the Salamon &amp; Gomez (2012) predominant-melody pitch contour and salience extraction algorithm, built by eleMusic Labs (eleMusic Inc., <a href=\"https://elemusiclabs.com\">https://elemusiclabs.com</a>) for symbolic lead-sheet transcription and multi-track music production in <a href=\"https://create.elemusiclabs.com\">eleMusic Create</a>.</p>",
+  "upload_type": "software",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Nelson, Joshua Michael",
+      "affiliation": "eleMusic Inc."
+    }
+  ],
+  "keywords": [
+    "music information retrieval",
+    "melody extraction",
+    "pitch tracking",
+    "salience",
+    "audio signal processing",
+    "python",
+    "elemusic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://elemusiclabs.com",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://create.elemusiclabs.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://huggingface.co/elemusic/elemusic-melodia-v1",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}

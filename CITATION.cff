@@ -3,14 +3,17 @@ title: "elemusic-melodia: Clean-Room Predominant-Melody Pitch & Salience Extract
 message: "If you use this software, please cite both this package and the original Salamon & Gomez (2012) algorithm paper."
 type: software
 authors:
+  - family-names: "Nelson"
+    given-names: "Joshua Michael"
+    affiliation: "eleMusic Inc."
   - name: "eleMusic Labs"
-    website: "https://elemusic.studio"
+    website: "https://elemusiclabs.com"
     email: "hello@elemusiclabs.com"
 repository-code: "https://github.com/eleMusicLabs/elemusic-melodia"
-url: "https://huggingface.co/elemusic/elemusic-melodia-v1"
+url: "https://elemusiclabs.com"
 license: Apache-2.0
-version: "1.0.0"
-date-released: "2026-11-27"
+version: "1.0.1"
+date-released: "2026-12-10"
 references:
   - type: article
     title: "Melody Extraction From Polyphonic Music Signals Using Pitch Contour Characteristics"
