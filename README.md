@@ -1,5 +1,7 @@
 # elemusic-melodia-v1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25079220.svg)](https://doi.org/10.5281/zenodo.25079220)
+
 [![CI](https://github.com/eleMusicLabs/elemusic-melodia/actions/workflows/ci.yml/badge.svg)](https://github.com/eleMusicLabs/elemusic-melodia/actions/workflows/ci.yml)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-elemusic--melodia--v1-f59e0b?style=flat-square)](https://huggingface.co/elemusic/elemusic-melodia-v1)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-16a34a?style=flat-square)](LICENSE)

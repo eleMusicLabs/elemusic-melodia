@@ -13,6 +13,7 @@ repository-code: "https://github.com/eleMusicLabs/elemusic-melodia"
 url: "https://elemusiclabs.com"
 license: Apache-2.0
 version: "1.0.1"
+doi: "10.5281/zenodo.25079220"
 date-released: "2026-12-10"
 references:
   - type: article
