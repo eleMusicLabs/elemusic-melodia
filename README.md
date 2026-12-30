@@ -98,7 +98,7 @@ If you use this implementation, please cite the original algorithm paper by Just
 Built by **eleMusic Labs** (**eleMusic Inc.**):
 
 - **eleMusic Labs (R&D & Overview):** [https://elemusiclabs.com](https://elemusiclabs.com)
-- **eleMusic Create (33-Tool Remote MCP Server, `com.elemusiclabs/mcp`):** [https://create.elemusiclabs.com/mcp-setup](https://create.elemusiclabs.com/mcp-setup) | [GitHub (`elemusic-studio-mcp`)](https://github.com/eleMusicLabs/elemusic-studio-mcp)
+- **[Set up eleMusic Create MCP in ChatGPT or Claude](https://create.elemusiclabs.com/mcp-setup)** · [GitHub](https://github.com/eleMusicLabs/elemusic-studio-mcp) · Registry ID `com.elemusiclabs/mcp`
 - **eleMusic Free MIDI Studio (Browser notation, PDF OMR & MusicXML):** [https://elemusic.studio](https://elemusic.studio)
 - **elemusic.fm (100% Original Streaming Library & 24/7 Genre Radio):** [https://elemusic.fm](https://elemusic.fm)
 - **Official Profiles:** [GitHub (`@eleMusicLabs`)](https://github.com/eleMusicLabs) | [Hugging Face (`@elemusic`)](https://huggingface.co/elemusic) | [LinkedIn (`eleMusic`)](https://www.linkedin.com/company/elemusic)
